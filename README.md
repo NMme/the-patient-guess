@@ -1,3 +1,5 @@
+> **Moved:** this exhibition now lives in [NMme/NMme.github.io](https://github.com/NMme/NMme.github.io). This repo is archived.
+
 # The Patient Guess
 
 An exhibition in six rooms about seeing through noise. It builds an intuition for the
